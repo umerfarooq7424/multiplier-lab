@@ -1,112 +1,13 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Multiplier Lab · Development scenarios</title>
-    <link rel="stylesheet" href="common.css" />
-    <link rel="stylesheet" href="lab.css" />
-  </head>
-  <body>
-    <header>
-      <div class="wrap">
-        <div class="brand">
-          <svg viewBox="0 0 36 36" aria-hidden="true" fill="#acedd4">
-            <rect x="1" y="20" width="9" height="15" rx="2" />
-            <rect x="13" y="11" width="9" height="24" rx="2" />
-            <rect x="25" y="1" width="9" height="34" rx="2" /></svg
-          >Multiplier Lab
-        </div>
-        <nav>
-          <a href="https://umerfarooq7424.github.io/housing-atlas/"
-            >Housing Atlas</a
-          ><button onclick="showDialog(method)">Methodology</button
-          ><button onclick="downloads()">Data library</button>
-        </nav>
-      </div>
-    </header>
-    <main>
-      <div class="row">
-        <div>
-          <h1>Development scenarios</h1>
-          <p class="sub">
-            Estimate how many residents and students a housing plan could
-            accommodate.
-          </p>
-        </div>
-        <div class="buttons">
-          <button onclick="print()">Print report</button
-          ><button class="primary" id="export" disabled>Export CSV</button>
-        </div>
-      </div>
-      <div class="grid layout">
-        <section class="card">
-          <div class="row">
-            <h2>Housing plan</h2>
-            <button class="text" onclick="reset()">Reset example</button>
-          </div>
-          <div class="settings">
-            <label>State or territory<select id="state"></select></label
-            ><label
-              >Survey period<select id="year">
-                <option value="2024">2020–2024</option>
-                <option value="2021">2017–2021</option>
-              </select></label
-            >
-          </div>
-          <div class="row">
-            <label for="occ">Expected occupancy</label
-            ><output id="pct">95%</output>
-          </div>
-          <input type="range" min="0" max="100" step="1" value="95" id="occ" />
-          <div class="row">
-            <h3>Unit mix</h3>
-            <span class="tag" id="count"></span>
-          </div>
-          <div id="mix"></div>
-          <button id="add" class="add" onclick="add()">
-            ＋ Add housing type
-          </button>
-          <details>
-            <summary>Price thresholds and assumptions</summary>
-            <p class="note" id="threshold"></p>
-            <p class="note">
-              All rows use the same occupancy rate. Price thirds are specific to
-              each state, period and tenure. Use distinct sets of planned units
-              for each row.
-            </p>
-          </details>
-        </section>
-        <div>
-          <section class="card results">
-            <div class="row">
-              <h2>Estimated demand</h2>
-              <span id="location"></span>
-            </div>
-            <div id="totals" aria-live="polite">Loading estimates…</div>
-            <div id="baseline"></div>
-            <div class="buttons">
-              <button id="pin" disabled>Set as baseline</button
-              ><button id="clear" hidden>Clear comparison</button>
-            </div>
-          </section>
-          <div id="error" role="alert"></div>
-          <section id="grades" class="card"></section>
-        </div>
-      </div>
-      <section class="card" id="audit"></section>
-    </main>
-    <footer class="row">
-      <span
-        >ACS / PRCS five-year microdata · Household-weighted planning
-        estimates</span
-      ><button class="text" onclick="downloads()">
-        Download multiplier data
-      </button>
-    </footer>
-    <dialog id="dialog"></dialog>
-    <script src="states.js"></script>
-    <script src="common.js"></script>
-    <script src="lab.js"></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplier Lab · Development Scenarios</title><meta name="description" content="Compare residential demographic multipliers by housing age, tenure, bedrooms and value using two five-year ACS periods.">
+<link rel="stylesheet" href="design.css"></head>
+<body data-app="lab"><header id="mast"></header><main class="wrap"><div class="row hero" id="headline"></div>
+<noscript>Enable JavaScript to explore the state tables.</noscript>
+<section id="filters" class="controls"></section><section id="picker" hidden></section>
+<div id="output"><p>Loading residential multipliers…</p></div>
+<details id="browse"><summary>Browse and export all 12 state tables</summary><div id="tables" style="margin-top:16px"></div></details>
+<section id="refcheck"></section><details id="downloads"></details><footer id="footer"></footer></main>
+<dialog id="dialog"></dialog><div id="tip" hidden></div>
+
+<script src="profiles.js"></script><script src="residential.js"></script></body></html>

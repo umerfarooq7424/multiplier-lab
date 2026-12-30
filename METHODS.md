@@ -1,35 +1,46 @@
 # Residential demographic multipliers
 
-The unit is an occupied housing unit. The estimand is the average count of a given outcome among occupied homes with a specified profile. A development with 200 planned homes, 95% expected occupancy and 0.30 public K–12 pupils per occupied home implies 57 pupils. Do not sum residents, children and pupils. These populations overlap.
+The three applications share the same database. They are independent calculations by the project developer using the U.S. Census Bureau’s five-year ACS and PRCS Public Use Microdata Sample. The 2017–2021 period provides a historical check. The 2020–2024 period is an independent extension. Rutgers has not certified this extension.
 
-## Universe and sources
+## Reference
 
-The [Census PUMS downloads](https://www.census.gov/programs-surveys/acs/microdata/access.html) include [2017–21](https://www2.census.gov/programs-surveys/acs/data/pums/2021/5-Year/) and [2020–24](https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/) five-year files. Puerto Rico uses PRCS. The source manifest records the SHA-256 hashes of 208 zip files, state-specific cut points and coverage. Each period includes all 50 states, DC and PR. The earlier period includes 6,119,665 sample households and 31,346 released profiles. The later period includes 6,361,303 and 32,210 respectively. These are overlapping samples. Never concatenate periods to estimate a single population.
+Alexandru Voicu and David Listokin, *Who Lives in America’s Housing? Fifty State Demographic Multipliers* (April 2025), Center for Urban Policy Research, Edward J. Bloustein School of Planning and Public Policy, Rutgers, The State University of New Jersey. See definitions on pp. 3–4, the organization of the tables on pp. 13–16, precision on pp. 28–31, and New Jersey tables in Part Two. The authors credit Umer Farooq for the database. The [Rutgers state files and Quick Guide](https://rutgers.app.box.com/v/dmtables-50states?page=1) provide the reference values. The report and state tables take precedence over inconsistent dates or repeated tenure labels in the brief guide.
 
-This is an independent implementation inspired by [the original dashboard](https://github.com/umerfarooq7424/Job-Sample-Code), whose README credits Alexandru Voicu for the earlier multipliers. No earlier multiplier files or source code were copied. The original estimation code and data tables were unavailable for comparison. Both periods here follow the same new specification. Do not attribute these estimates to the original researcher or the Census Bureau.
+## Table definitions
 
-## Definitions and export dictionary
+- II-A includes units built from 2000 through the survey end year. II-B covers construction of any year. The two ACS periods share 2020 and 2021. Avoid interpreting descriptive changes as independent estimates.
+- Single-family detached and attached and smaller multifamily (2–4 units) pool owned and rented homes. Mid-size (5–49 units), larger (50+ units) and all housing types separate owning and renting. The 28 published rows use 0–1, 2, 3 and 4–5 bedrooms where applicable. The all-types rows overlap the structure rows.
+- Tables 1–3 show household size (HS) and eight age cohorts, school-age children (SAC, 5–17) and public school children (PSC, 5–17 with SCH = 2). The elementary, junior high school and high school columns use ages 5–10, 11–13 and 14–17 as inferred from the workbooks. Treat them as age proxies.
+- Tables 4–6 report weighted households, standard error, 90% confidence bounds and error margin as percentage (EMP) for HS, SAC and PSC. The applications also show the unweighted sample. No sample yields a blank value. For zero outcomes the statistical fields are unavailable. EMP above 50% is a caution from the report. A sample below 30 is an additional project flag.
 
-Filter housing records to TYPEHUGQ = 1, NP > 0 and WGTP > 0. Within each state and window join person records by SERIALNO. Verify household key uniqueness and age totals against NP. Zero-child households stay in the denominator.
+## Reconstruction of the calculation
 
-The CSV dimensions after end_year and state also form the five-character key in browser datasets. Zero in any position removes that restriction. Profiles overlap, so do not sum rows. The direct all-housing key is 00000.
+Join the state and period housing and person records by SERIALNO. Use occupied units with TYPEHUGQ 1, NP and WGTP positive, BLD 2–9, TEN 1–3 and up to five bedrooms. TEN 4 is excluded from these estimates to align with the reference files, although the general glossary includes no-cash-rent households under renters. Each result is the sum of PWGTP for the relevant people divided by the sum of WGTP for all households in that row. Homes with no children remain in the denominator.
 
-| Field | Nonzero codes |
-|---|---|
-| structure | 1 detached (BLD 2), 2 attached (3), 3 two to four units (4–5), 4 five to 49 units (6–8), 5 fifty or more (9), 6 mobile or other (1,10) |
-| tenure | 1 owner (TEN 1–2), 2 renter including no cash rent (3–4) |
-| beds | 1 studio or one bedroom, 2 two, 3 three, 4 four or more (BDSP) |
-| built_2000_plus | 1 built from 2000 through the period end (YRBLT) |
-| tier | 1 lower, 2 middle, 3 upper third |
+Use VALP for owners and 110 × GRNTP for renters. For each year, state and profile use household-weighted medians for newer units and weighted thirds for all units. Average adjacent values if cumulative weight exactly equals the target. Median ties enter Below Median. Ties at the tercile boundaries enter the second or third band. Adjusting within a year multiplies all values by the same factor and leaves ranks intact.
 
-For owners, use VALP. For renters, use monthly GRNTP. Multiply by ADJHSG / 1,000,000 and round to whole end-year dollars. Determine thresholds separately within each state, period and tenure using the first values where cumulative WGTP reaches one third and two thirds. Include ties in the lower group. Missing or nonpositive prices contribute to unrestricted estimates only. Use the same cutoffs for newer housing and all construction years. Combined tenure uses corresponding ranks in separate distributions. The tiers describe relative prices, not fixed affordability levels. These choices differ from the median split in the original interface.
+The dollar labels show a pooled median or the 33rd and 67th percentiles rounded to $1,000 after multiplying by ADJHSG / 1,000,000. They are summaries expressed in survey-end dollars. The annual splits determine membership. Several historical files appear to display nominal newer-unit medians. Following the report, the new views show adjusted medians. A price band does not establish affordability or subsidy status.
 
-Sample and weighted_homes give raw household count and estimated occupied homes. The 17 measures are NP, ages 5–17, public K–12 ages 5–17, eight age bands and two sets of three grade bands. The two 5–17 columns intentionally repeat the school-age total in the age profile. K–5, 6–8 and 9–12 correspond to SCHG 2–7, 8–10 and 11–14 among ages 5–17. Public additionally requires SCH = 2. Children not enrolled in those grades are excluded from grade counts.
+For a total T the replicate SE equals the square root of the sum of 80 squared differences from T divided by 20. With m = P/H the ratio error is sqrt(SE(P)^2 + m^2 × SE(H)^2) / H. This approximation omits covariance and holds category boundaries fixed. It is inferred from the statistical tables. The 90% interval is the estimate plus or minus 1.645 SE, retaining negative lower limits. EMP equals 1.645 SE divided by m. A mixed development has no combined interval here.
 
-## Estimator and uncertainty
+## Reference comparison and scope
 
-For each sampled home i let y_i be its count and w_i its household weight WGTP. Use m = sum(w_i y_i) / sum(w_i). We use household weights even for counts of people because each observation is a home with a roster. This differs from a ratio of separately weighted person and housing totals. Do not interpret these as official population tabulations.
+Published HS, SAC and PSC come from the original table positions, including possible displaced rows. The app shows them alongside raw-data reconstructions. Texas provides text matrices. Washington’s folder includes two newer-unit files, so an all-unit reference is unavailable. Missing values remain missing. Neither the statewide averages nor the occupancy scenarios predict a specific site's enrollment change.
 
-Repeat the ratio with WGTP1 through WGTP80. SE = sqrt((4/80) × sum((m_r − m)^2)). The 90% margin is 1.645 × SE. See [Census technical documentation](https://www.census.gov/programs-surveys/acs/microdata/documentation.html). Price thresholds stay fixed across replicates. The resulting conditional errors omit threshold estimation and model uncertainty. Published cells contain at least 30 sample homes. The interface flags fewer than 100 homes, relative margins above 50%, zero estimates and undefined errors. These are analyst choices. A raw SE of zero on a zero outcome provides no useful upper bound. The interface suppresses its margin. Blank estimates mean absent or suppressed cells.
+The previous exploratory model remains accessible via expanded.html. Its household-only estimator, observed grade groups, pricing, broader universe and sample suppression differ. Files such as common.js, old year-prefixed chunks, manifest.json and the earlier Python scripts and compressed CSV releases belong to that model. The active views use profiles.js and residential.js.
 
-Compare periods descriptively. They share 2020 and 2021, and the newer construction cohort changes. Project-level estimates use a common occupancy assumption applied to disjoint planned units. No joint prediction interval is implied. Consult local enrollment and housing evidence for actual capacity decisions.
+## Source and reproduction
+
+[Census files for 2017–2021](https://www2.census.gov/programs-surveys/acs/data/pums/2021/5-Year/) · [Census files for 2020–2024](https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/) · [Technical documentation](https://www.census.gov/programs-surveys/acs/microdata/documentation.html).
+
+Use Python 3.12 with NumPy, pandas and pyarrow. For example, run the following for New Jersey using a POSIX shell with curl. Output includes the annual boundaries, both pooled label conventions, raw sample size, weighted totals and estimates.
+
+```sh
+python -m pip install numpy pandas pyarrow
+ACS_YEAR=2021 python download_pums.py nj
+ACS_YEAR=2024 python download_pums.py nj
+python rebuild.py nj 2021
+python rebuild.py nj 2024
+```
+
+Each output file has two arrays (II-A, II-B), then 28 groups in publisher order. For each group, rows follow the value-band order. Indices 0–4 are the sample count and weighted totals for homes, persons, SAC and PSC. Indices 5–7 are HS, SAC, PSC. Indices 8–15 are age cohorts, 16–18 SAC by level, 19–21 PSC by level and 22–24 the three standard errors. II-A uses adjusted for its label, II-B uses cuts. The separate original-position reference values do not enter the calculations.
