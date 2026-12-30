@@ -1,0 +1,4682 @@
+[
+  {
+    "year": 2024,
+    "state": "ri",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        327928.0,
+        482329.0
+      ],
+      [
+        1093.0,
+        1622.0
+      ]
+    ],
+    "sha256": {
+      "csv_hri.zip": "90fd8f5d577260ebbafbcf8231506a4aa644d3902d2303d4d109db8153a48238",
+      "csv_pri.zip": "ab856a1c287f9930d0886a8b2e733313b08d7a6f07114e4e3bbf711337d7fa24"
+    },
+    "released": 442,
+    "total": [
+      20182,
+      441570,
+      2.3585751,
+      0.3446067,
+      0.277734
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "nj",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        350000.0,
+        562717.0
+      ],
+      [
+        1430.0,
+        2026.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnj.zip": "e91c105bd414e7412d3e5ebd6250ad25a583dc38937029ece9c8e5165d714ba5",
+      "csv_pnj.zip": "42a717626e260e1c537d6ab3d177594edc952926f1b68480a717e67fa88df680"
+    },
+    "released": 697,
+    "total": [
+      167976,
+      3507701,
+      2.5854681,
+      0.4214142,
+      0.3471673
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ny",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        257345.0,
+        607274.0
+      ],
+      [
+        1228.0,
+        2059.0
+      ]
+    ],
+    "sha256": {
+      "csv_hny.zip": "393444456bfaf6bf935920852861979253b0a7a79c9eeb8ec0e2a7053c6d478d",
+      "csv_pny.zip": "2d2c3fe8326856906320fa4e4a0adea563a354a4de71b777ebd81d96b3717e46"
+    },
+    "released": 784,
+    "total": [
+      377044,
+      7722657,
+      2.4531139,
+      0.3684692,
+      0.2953133
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ca",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        546547.0,
+        926854.0
+      ],
+      [
+        1664.0,
+        2465.0
+      ]
+    ],
+    "sha256": {
+      "csv_hca.zip": "884978346af25a55e659fd7318c9676c7e05a2875c9ef565f24162c4103df63e",
+      "csv_pca.zip": "4bfcabfdac8ba51becd0c9f2b285c0830d34d3c28a6094779b11e6da0a0a13bd"
+    },
+    "released": 812,
+    "total": [
+      660949,
+      13548095,
+      2.7403356,
+      0.4519982,
+      0.3839876
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "tx",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        205876.0,
+        364426.0
+      ],
+      [
+        1170.0,
+        1670.0
+      ]
+    ],
+    "sha256": {
+      "csv_htx.zip": "15a22511e75b24c4be7801e9948219a5facef2c459aad845df3dff5af5569f7e",
+      "csv_ptx.zip": "4ea2f374dd8870daccba5d1080627ea5c84fd64e3a07633a3b9e75f27593590c"
+    },
+    "released": 802,
+    "total": [
+      497880,
+      10992823,
+      2.619361,
+      0.4919522,
+      0.4177856
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "fl",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        267960.0,
+        450000.0
+      ],
+      [
+        1393.0,
+        1966.0
+      ]
+    ],
+    "sha256": {
+      "csv_hfl.zip": "dadf69309b76a3eef31006ab6beb44fda26fa0b14f4c0984d50e09226bff87ac",
+      "csv_pfl.zip": "8a75d873fe6eeba8b78de91307d2712488e283e8acb97da87f350d39b0d92f36"
+    },
+    "released": 812,
+    "total": [
+      402649,
+      8752808,
+      2.3956874,
+      0.3500423,
+      0.2766406
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "dc",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        566158.0,
+        975376.0
+      ],
+      [
+        1554.0,
+        2429.0
+      ]
+    ],
+    "sha256": {
+      "csv_hdc.zip": "b7027875827a63f102db865da8f6a20d901d46d4d6fc1376780b5f3bd9857e78",
+      "csv_pdc.zip": "bc9ea5024f1fe1755274171bd3374488f63ef454baf1e46c2c77a74b67e79ee9"
+    },
+    "released": 451,
+    "total": [
+      14968,
+      324491,
+      1.9373788,
+      0.2244315,
+      0.1711511
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "pr",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        102938.0,
+        160776.0
+      ],
+      [
+        460.0,
+        710.0
+      ]
+    ],
+    "sha256": {
+      "csv_hpr.zip": "4b7a1fad1aec88a83ec2d9a50085e6c4dbb19e38d93370079b17f65be6af942a",
+      "csv_ppr.zip": "21617f60d99da80c46596f53c8518faf84cfc7646d062eb20d7ccea7224a36b9"
+    },
+    "released": 578,
+    "total": [
+      57465,
+      1290863,
+      2.2456008,
+      0.2988745,
+      0.2085039
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "al",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        144821.0,
+        280000.0
+      ],
+      [
+        832.0,
+        1200.0
+      ]
+    ],
+    "sha256": {
+      "csv_hal.zip": "db245f42d9f87e5a3ace9ed296eb66d9d1dd8d9dfb2ada4636d29e00159adad4",
+      "csv_pal.zip": "3f992848280da50573378195ae194bccf10a730aa2611c62ae817fc3e4a2aae8"
+    },
+    "released": 642,
+    "total": [
+      100683,
+      1997245,
+      2.3471807,
+      0.398888,
+      0.3152558
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ak",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        277932.0,
+        425000.0
+      ],
+      [
+        1150.0,
+        1700.0
+      ]
+    ],
+    "sha256": {
+      "csv_hak.zip": "6918d307f7c0ebcf5ce07372b313d20c6f88d2da29fde20f9dad245521fffc62",
+      "csv_pak.zip": "c08208110d686c859075ea37f29c6ada90c6aa604219249b4c06a91e15757dd7"
+    },
+    "released": 425,
+    "total": [
+      11592,
+      270537,
+      2.5275323,
+      0.47541,
+      0.3717384
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "az",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        303637.0,
+        485819.0
+      ],
+      [
+        1263.0,
+        1836.0
+      ]
+    ],
+    "sha256": {
+      "csv_haz.zip": "152af6e204a1bfa3091ddbece13d6fd0450d680aa459d38b908b0f3ce5d0430b",
+      "csv_paz.zip": "31e2416840a7843a7a8272742f112a47c40c76b6cf968640eeedf1468d26e942"
+    },
+    "released": 712,
+    "total": [
+      137510,
+      2856083,
+      2.5134994,
+      0.4288534,
+      0.3570901
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ar",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        130000.0,
+        250000.0
+      ],
+      [
+        803.0,
+        1108.0
+      ]
+    ],
+    "sha256": {
+      "csv_har.zip": "82de4a8554d465a9af0f63d2b538ccac18f4fb0da621c3f2fcfe8948fb83958b",
+      "csv_par.zip": "8c4e16581af0f1797199a720f91d87a466fe6b393fa62a82b66d3e6f0bb0efd8"
+    },
+    "released": 581,
+    "total": [
+      60416,
+      1205984,
+      2.3997284,
+      0.4255579,
+      0.346648
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "co",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        428737.0,
+        643105.0
+      ],
+      [
+        1490.0,
+        2069.0
+      ]
+    ],
+    "sha256": {
+      "csv_hco.zip": "e9b229c5b25ea55dd93d4a9b70c83b493b9abc8adb25662acc726b6670319123",
+      "csv_pco.zip": "95876cd09e8de896bb8a4122d4c80f185b47588492ffc277107ebf237fa2f937"
+    },
+    "released": 699,
+    "total": [
+      116971,
+      2374207,
+      2.4001273,
+      0.3861142,
+      0.323572
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ct",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        289642.0,
+        455456.0
+      ],
+      [
+        1235.0,
+        1780.0
+      ]
+    ],
+    "sha256": {
+      "csv_hct.zip": "2d90bf713dd813941740d9e124cb0a320cf2436899840cce6eb1e9e316feddc0",
+      "csv_pct.zip": "33e0ede6b8f0a18dde7e4d229efdabeb866f377bbf46e0a6b14a5b76d2eac9e6"
+    },
+    "released": 586,
+    "total": [
+      70060,
+      1434014,
+      2.4147909,
+      0.3757,
+      0.3256042
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "de",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        272263.0,
+        425000.0
+      ],
+      [
+        1204.0,
+        1626.0
+      ]
+    ],
+    "sha256": {
+      "csv_hde.zip": "b2e1b184dc7b6f864679c766ad8f1613a8cbe7067a888e120bb5efe03a21ceb9",
+      "csv_pde.zip": "863e5291608cea6436e1e70e6e0e8f408466bf99dea9a125f46cb510d268ba4c"
+    },
+    "released": 471,
+    "total": [
+      19743,
+      402038,
+      2.4006462,
+      0.3780016,
+      0.2970142
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ga",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        218619.0,
+        390000.0
+      ],
+      [
+        1112.0,
+        1688.0
+      ]
+    ],
+    "sha256": {
+      "csv_hga.zip": "957592bc121d72a2158b0ee586bee28027ba57c3de1df91c296a339db62a71e2",
+      "csv_pga.zip": "28e492b2fd01a093f7262ca78b22308480c9c1ea10e05ef55cba69a90cf9b295"
+    },
+    "released": 740,
+    "total": [
+      190008,
+      4074378,
+      2.5032606,
+      0.4393964,
+      0.3628191
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "hi",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        617627.0,
+        1000000.0
+      ],
+      [
+        1591.0,
+        2455.0
+      ]
+    ],
+    "sha256": {
+      "csv_hhi.zip": "86f14f546b783426ebe15d22ec2cebb730e76d62834c6eac31bffbea6d6e0710",
+      "csv_phi.zip": "e0ec37d4bfa6c8acfb0260c82def5b7e20e81fc8f107c22d3f6f157be9bebc94"
+    },
+    "released": 548,
+    "total": [
+      25338,
+      492451,
+      2.7791638,
+      0.4364779,
+      0.3219264
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "id",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        321553.0,
+        514484.0
+      ],
+      [
+        1008.0,
+        1529.0
+      ]
+    ],
+    "sha256": {
+      "csv_hid.zip": "6ed47e4a63feedaf316b6393df86641bee7361d48a63815bed0b1632d591bfea",
+      "csv_pid.zip": "3dcdf07173ed58e0ff097f39093067ce28c515102f31d91d01b38ad44262eb92"
+    },
+    "released": 558,
+    "total": [
+      35322,
+      712999,
+      2.6002603,
+      0.5081241,
+      0.4122979
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "il",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        191164.0,
+        347570.0
+      ],
+      [
+        1040.0,
+        1596.0
+      ]
+    ],
+    "sha256": {
+      "csv_hil.zip": "fb68878d25f04ae5cf3d27b15a6f4732f17bb95247c160f0eb01c0ab7cb48b42",
+      "csv_pil.zip": "15c06afac59334fabe33abd4c05cf57d88348395a7ee2fa50585ff5e4f72ff2d"
+    },
+    "released": 743,
+    "total": [
+      252463,
+      5036446,
+      2.4187749,
+      0.3941468,
+      0.3229976
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "in",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        160776.0,
+        280000.0
+      ],
+      [
+        904.0,
+        1235.0
+      ]
+    ],
+    "sha256": {
+      "csv_hin.zip": "d94c7b0900e1b63e45a825f7c979363ed6868d096b4616463ffd885dc4387308",
+      "csv_pin.zip": "e218fc49d90ccb96de4f676297f53ceae368194ca93359dede20da56d5d319ae"
+    },
+    "released": 654,
+    "total": [
+      135266,
+      2716004,
+      2.4198576,
+      0.4278841,
+      0.338255
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ia",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        151818.0,
+        267960.0
+      ],
+      [
+        830.0,
+        1150.0
+      ]
+    ],
+    "sha256": {
+      "csv_hia.zip": "498cbb239fb676a80c30226090f4c9117068e846884c664b90b2a0eee5c25d30",
+      "csv_pia.zip": "70ff63b06b6a218e19e2bd7eed687b111de4c1bd8cab42feaff4cc5ed8b67357"
+    },
+    "released": 567,
+    "total": [
+      68218,
+      1315703,
+      2.3449608,
+      0.4172142,
+      0.3457809
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ks",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        150000.0,
+        295435.0
+      ],
+      [
+        875.0,
+        1256.0
+      ]
+    ],
+    "sha256": {
+      "csv_hks.zip": "043bce53e9f5d19f76b018912f5e9abeef83f0294ef12178cff766c7e4ad5d38",
+      "csv_pks.zip": "7a12892dee09b189019eb9c750c0197629532c750d1640446046ace757c180f8"
+    },
+    "released": 569,
+    "total": [
+      60275,
+      1174070,
+      2.4115615,
+      0.4358479,
+      0.3509092
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ky",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        150000.0,
+        267960.0
+      ],
+      [
+        809.0,
+        1152.0
+      ]
+    ],
+    "sha256": {
+      "csv_hky.zip": "6fa924e27d53b9764b0d9bce7cfb6876d08c7db208066e89940b82034b9c8a4b",
+      "csv_pky.zip": "e1786270c2d906871d88df20b7dcd71ce3be34277689f4873b57d4aa56b93522"
+    },
+    "released": 638,
+    "total": [
+      91389,
+      1814466,
+      2.3935637,
+      0.4169254,
+      0.3259808
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "la",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        154407.0,
+        278679.0
+      ],
+      [
+        887.0,
+        1254.0
+      ]
+    ],
+    "sha256": {
+      "csv_hla.zip": "7ce79c5fee4e3281c34a5d89b839c803c4ee7e6f082ee5636634363527757be9",
+      "csv_pla.zip": "135dcd459e33f8467221ae2fb30e1d353126ab93e0e74dc08e57b71ca59a0fd9"
+    },
+    "released": 655,
+    "total": [
+      87388,
+      1804786,
+      2.3641579,
+      0.4146231,
+      0.3109083
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "me",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        206473.0,
+        376534.0
+      ],
+      [
+        926.0,
+        1400.0
+      ]
+    ],
+    "sha256": {
+      "csv_hme.zip": "bb89bd6c752f100aea9359ca6bdb51a9720dffc40209f5e456395a87d8a6064e",
+      "csv_pme.zip": "b3c01c74a02b85121f959ddcb94dadf4310aa275fa52c3705f5141bf99c9178e"
+    },
+    "released": 502,
+    "total": [
+      30029,
+      597160,
+      2.2377135,
+      0.3195877,
+      0.2645706
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "md",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        325000.0,
+        516183.0
+      ],
+      [
+        1425.0,
+        1983.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmd.zip": "602ee6b08b91c3c53033c4ee8989b8b2acd9ebe8421db473050eb2c1aecd635e",
+      "csv_pmd.zip": "478c5d3b633b1e31794a49db7a269de216a92b6246d4e172623d6e2e53339bce"
+    },
+    "released": 647,
+    "total": [
+      115872,
+      2362927,
+      2.5083936,
+      0.4199588,
+      0.3344259
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ma",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        428737.0,
+        696697.0
+      ],
+      [
+        1336.0,
+        2208.0
+      ]
+    ],
+    "sha256": {
+      "csv_hma.zip": "a2940ec8cd41d3e4f8becf06ecea545e91edd2e7759fa092e61bd2780c45a519",
+      "csv_pma.zip": "3a40bd5a68fa364fad15f946853556016aa27a80441e4e0e49310922fca2af35"
+    },
+    "released": 675,
+    "total": [
+      136125,
+      2785044,
+      2.4297325,
+      0.3589649,
+      0.2983741
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "mi",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        167992.0,
+        303637.0
+      ],
+      [
+        947.0,
+        1332.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmi.zip": "243807dac35eaf1a1c625077a130513ee0926b3b15b8533d2fd482a932c28a9b",
+      "csv_pmi.zip": "e8de456cc5b2a5b45843227c228275fc3d85446128d6f7bae089f81965151907"
+    },
+    "released": 698,
+    "total": [
+      207599,
+      4076371,
+      2.3698841,
+      0.3814643,
+      0.3125241
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "mn",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        254885.0,
+        400000.0
+      ],
+      [
+        1048.0,
+        1570.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmn.zip": "23fe674afa6b880f9bee21c9bfce6afec1760cba758a19dce640771aecb519ea",
+      "csv_pmn.zip": "4722313956b1a6ad1c45f790d3c6703b9cdddf93267d81b733f283bc245df16e"
+    },
+    "released": 652,
+    "total": [
+      115955,
+      2307960,
+      2.4079247,
+      0.4192638,
+      0.3434479
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ms",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        107184.0,
+        231610.0
+      ],
+      [
+        785.0,
+        1127.0
+      ]
+    ],
+    "sha256": {
+      "csv_hms.zip": "59901fe4b4319f994d2e33b66830526eb191ca350e4d25744c334aa3d39aa997",
+      "csv_pms.zip": "1a87704fa5578a79690dede421042f762fe2813af2c2691ffcd82fa31b643cfc"
+    },
+    "released": 584,
+    "total": [
+      55952,
+      1145427,
+      2.3944887,
+      0.4255845,
+      0.3346106
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "mo",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        165000.0,
+        300000.0
+      ],
+      [
+        870.0,
+        1228.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmo.zip": "e518bab9a87913fd7e12e8b1f393c4d1a87aceaf65970e84419a7ea02bb57f34",
+      "csv_pmo.zip": "ed77df226dfe261d3431e4fafdb06537d3c48fba532f0b51a7e2e9c4b612a24d"
+    },
+    "released": 683,
+    "total": [
+      127530,
+      2508245,
+      2.3595107,
+      0.4074279,
+      0.3169826
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "mt",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        267960.0,
+        485819.0
+      ],
+      [
+        894.0,
+        1357.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmt.zip": "35c52b4257d372f20708c3a117b5d8002912a947f3445f0047a1db6bac065914",
+      "csv_pmt.zip": "16dc7f5167866a10eb2fd2f2d903147fee0343cf6f8d45ca1d56513f2e8fdf6f"
+    },
+    "released": 507,
+    "total": [
+      22921,
+      458871,
+      2.2957324,
+      0.3735756,
+      0.2994632
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ne",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        180141.0,
+        301227.0
+      ],
+      [
+        904.0,
+        1269.0
+      ]
+    ],
+    "sha256": {
+      "csv_hne.zip": "221f731012979df01d82b21be7cf9a999e3f2f752aa1c6b52cb664dc502b1366",
+      "csv_pne.zip": "ec0c90d74011b8f7303f7c4e135320900a6beb2a0e7ff0a374ddb208ce33f9ea"
+    },
+    "released": 507,
+    "total": [
+      40609,
+      797838,
+      2.4217698,
+      0.4576593,
+      0.365682
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "nv",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        360000.0,
+        514484.0
+      ],
+      [
+        1344.0,
+        1860.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnv.zip": "9401f28aa17e442a0bfb054e2de8773a54e42281eec61a8da646d4bc36f4c9e6",
+      "csv_pnv.zip": "fc85e8c0271adfc2cf6a5ff0632fe01ec747c689c031800251fa5be63f0d1295"
+    },
+    "released": 649,
+    "total": [
+      58818,
+      1202588,
+      2.5139815,
+      0.4143248,
+      0.3428722
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "nh",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        312813.0,
+        482329.0
+      ],
+      [
+        1251.0,
+        1801.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnh.zip": "00d446e52c3d38b754f6fbc1bf29fc97adbc88698424a74e9d7323e101dda040",
+      "csv_pnh.zip": "480e9c2692e3a97b88ea83503e2711b873a51f49410e5e5ac6bb875661204b41"
+    },
+    "released": 510,
+    "total": [
+      28158,
+      555824,
+      2.3538728,
+      0.3379955,
+      0.2766685
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "nm",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        182182.0,
+        321553.0
+      ],
+      [
+        872.0,
+        1290.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnm.zip": "32c25568718cebe55842572c332238e53d2bab3006a677d851e736f545a9d70d",
+      "csv_pnm.zip": "92a34f8c31b8edf6da8863ca73259700c34352b3e0a420c0036c672482bb70a7"
+    },
+    "released": 579,
+    "total": [
+      39815,
+      837418,
+      2.3481475,
+      0.3875162,
+      0.3242538
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "nc",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        205876.0,
+        376510.0
+      ],
+      [
+        990.0,
+        1506.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnc.zip": "a2c613e758a93c37f04d76d7cfe7fb0f74f9e4b904fca3c3e4c7030e2b2e6809",
+      "csv_pnc.zip": "2e6a41e0eb00dadc047b452c2737c6846ad5ecc6013618967c27579ec06adfb6"
+    },
+    "released": 739,
+    "total": [
+      209431,
+      4282344,
+      2.3661418,
+      0.3886855,
+      0.3130363
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "nd",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        182182.0,
+        321553.0
+      ],
+      [
+        810.0,
+        1150.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnd.zip": "dae1c228e6730b0676fab7efce9249e4e438c697d472b59f353c2832f19a3940",
+      "csv_pnd.zip": "5396593e8598dc8773421a6aaff2e071d2372f0f04c371e076184b1ac5017ab8"
+    },
+    "released": 472,
+    "total": [
+      16871,
+      331054,
+      2.2899829,
+      0.4066285,
+      0.3331118
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "oh",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        157891.0,
+        283079.0
+      ],
+      [
+        869.0,
+        1225.0
+      ]
+    ],
+    "sha256": {
+      "csv_hoh.zip": "6e2db8c6343c2e5facffceda3a17a04b3e40d0cb87776bc17acdeaae17172706",
+      "csv_poh.zip": "4ba59d6549520d7fe771eb169df4b1c89caa1d76783ee813397e0f9f38beb531"
+    },
+    "released": 711,
+    "total": [
+      242377,
+      4863194,
+      2.3346733,
+      0.39385,
+      0.3087243
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ok",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        144699.0,
+        260000.0
+      ],
+      [
+        857.0,
+        1194.0
+      ]
+    ],
+    "sha256": {
+      "csv_hok.zip": "630600b3feec4965eb4e5b906fefe36d616c4a95c2c90002769719f665b3c363",
+      "csv_pok.zip": "bd831a61ae5119e144e600d9c477fcd29a0d08eb986b9bc36116ca96037cfb13"
+    },
+    "released": 589,
+    "total": [
+      75105,
+      1562394,
+      2.438655,
+      0.4518239,
+      0.3685364
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "or",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        391164.0,
+        579284.0
+      ],
+      [
+        1265.0,
+        1787.0
+      ]
+    ],
+    "sha256": {
+      "csv_hor.zip": "b610bcff1d1015f62acd4d1b3f6ecf9f2a7042604baa050d5862ac6a22bd9c3b",
+      "csv_por.zip": "25d82d970546771ca413e343d0f7bec4bce713e10b632bd8b287ffdf40adc890"
+    },
+    "released": 680,
+    "total": [
+      84385,
+      1718423,
+      2.3936109,
+      0.3744567,
+      0.300866
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "pa",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        185000.0,
+        334548.0
+      ],
+      [
+        986.0,
+        1493.0
+      ]
+    ],
+    "sha256": {
+      "csv_hpa.zip": "a3d8fb52dc42e58f9766bba2991969855feb18534ff45ce8d9732a7a12f50ab3",
+      "csv_ppa.zip": "886aa6c359e496f13c123a749eedbb80aec990d9ce013d4ff6e8a303a8a5f92a"
+    },
+    "released": 728,
+    "total": [
+      267558,
+      5274854,
+      2.3599429,
+      0.3726355,
+      0.2916136
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "sc",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        185000.0,
+        347570.0
+      ],
+      [
+        972.0,
+        1435.0
+      ]
+    ],
+    "sha256": {
+      "csv_hsc.zip": "d2590da5a30379c5d5bf3b2d2ad18179d487c2de21f279311fd4e8218d8ade1b",
+      "csv_psc.zip": "995f6c7a3a90854924618bfda143d0ab5e0fa2f84d82c16127073a8b7ba487a1"
+    },
+    "released": 691,
+    "total": [
+      104383,
+      2117988,
+      2.3592971,
+      0.3806712,
+      0.3084201
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "sd",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        185371.0,
+        330000.0
+      ],
+      [
+        782.0,
+        1125.0
+      ]
+    ],
+    "sha256": {
+      "csv_hsd.zip": "06e5ac014b5681f3f0b395bc7d34d2345bd667abe0e0f0a6589af3c58c5b2bde",
+      "csv_psd.zip": "60012d13934b5d1cd2a6e6029b6f63b53c47cbb16ea5cb77f567897217a441fe"
+    },
+    "released": 465,
+    "total": [
+      18534,
+      365549,
+      2.3698902,
+      0.4413252,
+      0.3605673
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "tn",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        205876.0,
+        375145.0
+      ],
+      [
+        967.0,
+        1462.0
+      ]
+    ],
+    "sha256": {
+      "csv_htn.zip": "7e5740ef030b9368f5dd8c30f44742e11963584391a8fea0148c0080a7c96e94",
+      "csv_ptn.zip": "171eb1c50ba525835a8f4e12255b8c35f087d99724ff226f6628b167cc2eaca9"
+    },
+    "released": 707,
+    "total": [
+      138767,
+      2824276,
+      2.3930947,
+      0.3976956,
+      0.3090604
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "ut",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        405498.0,
+        591893.0
+      ],
+      [
+        1240.0,
+        1760.0
+      ]
+    ],
+    "sha256": {
+      "csv_hut.zip": "58e9127e335fae31fda2416ae802a073e2e947a4a11767018f2e631c13fd2fa0",
+      "csv_put.zip": "3d5b4808535747554ee8a70119a456d3aafa6800ca850f6c4bfd47a92397109e"
+    },
+    "released": 614,
+    "total": [
+      56170,
+      1124821,
+      2.9450713,
+      0.6307137,
+      0.5445613
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "vt",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        231713.0,
+        400000.0
+      ],
+      [
+        1020.0,
+        1565.0
+      ]
+    ],
+    "sha256": {
+      "csv_hvt.zip": "dd4176ab0e756023d44bbbb376755194496776d455de8e27cabc032baff99a7a",
+      "csv_pvt.zip": "e9cf24615a4f21bf253bf1de1996819e895c5ed54a5f871b0e58134c7cc2dda0"
+    },
+    "released": 407,
+    "total": [
+      14125,
+      273413,
+      2.2249271,
+      0.3236203,
+      0.2588355
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "va",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        287848.0,
+        509125.0
+      ],
+      [
+        1253.0,
+        1930.0
+      ]
+    ],
+    "sha256": {
+      "csv_hva.zip": "fc6e7f985e348fa44cb0d62c2cee9d76ea12c61e6a93958a0a4b3c51ebc9d33a",
+      "csv_pva.zip": "c7c854f1cd5c91b31e5b733cfe719212c9ff7b55a611acc5e96ec1a547dc1d10"
+    },
+    "released": 719,
+    "total": [
+      166135,
+      3365747,
+      2.4543164,
+      0.4129259,
+      0.3349084
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "wa",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        430000.0,
+        700000.0
+      ],
+      [
+        1445.0,
+        2100.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwa.zip": "8953f0bc35023b333f466219a6246f08a850cbda48c0510ec0744e59d0b74c93",
+      "csv_pwa.zip": "7d6dd18095872ce2636ed5e65b96c7d24724f2801ea3028012d694493b3708d6"
+    },
+    "released": 737,
+    "total": [
+      151823,
+      3064827,
+      2.4724081,
+      0.4059205,
+      0.3297795
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "wv",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        107184.0,
+        214368.0
+      ],
+      [
+        731.0,
+        1030.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwv.zip": "3f162f927c2b1e4943f76a533afe63537b28ecb1d57c4be241b4f30d5f05b41c",
+      "csv_pwv.zip": "ea06c6531ae54e869b35a3931126bc6510d39098fe211c42794903b121711b9e"
+    },
+    "released": 523,
+    "total": [
+      36669,
+      728666,
+      2.2896155,
+      0.3567958,
+      0.2873662
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "wi",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        202749.0,
+        344842.0
+      ],
+      [
+        922.0,
+        1276.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwi.zip": "f1e83717c01e0b887b2addcd7abe28530b4df12f2f07f8f5ae691cd78ea70372",
+      "csv_pwi.zip": "570b9b56cb685a2313a31ac6916c0ec825460801559445262097fa1e36571c6a"
+    },
+    "released": 655,
+    "total": [
+      125648,
+      2479486,
+      2.3031181,
+      0.3829201,
+      0.3003425
+    ]
+  },
+  {
+    "year": 2024,
+    "state": "wy",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        236757.0,
+        375376.0
+      ],
+      [
+        820.0,
+        1193.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwy.zip": "237dfb058226c66f8dbf9efabadda1290aa69e3951e8198177be39fef608a815",
+      "csv_pwy.zip": "e80900d6826c8fef4c6f7230f3c967457aa86f06e750f050d8cf406888d19b73"
+    },
+    "released": 414,
+    "total": [
+      12184,
+      243312,
+      2.3352814,
+      0.4104031,
+      0.3451412
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ri",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        250000.0,
+        366343.0
+      ],
+      [
+        906.0,
+        1300.0
+      ]
+    ],
+    "sha256": {
+      "csv_hri.zip": "2ef3db08eb75454e989c2e1897afdf667333c884ae84404d1e728858c705971e",
+      "csv_pri.zip": "5a8818067e2e56352e0e56413d93c4f44d1d2f5ca801fd92dae93fdd65d86cf4"
+    },
+    "released": 427,
+    "total": [
+      20360,
+      426769,
+      2.3602206,
+      0.3623389,
+      0.2946653
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "nj",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        280837.0,
+        450398.0
+      ],
+      [
+        1210.0,
+        1705.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnj.zip": "1658da1b528d575d909737e2422d0fcc7797451a5f03b7afdd3d7821fd75114d",
+      "csv_pnj.zip": "6a294010712a174650f7981f6ecc23f7ace47746e06c6ed73bc50dbdd88c965a"
+    },
+    "released": 677,
+    "total": [
+      160866,
+      3397159,
+      2.5893142,
+      0.4371856,
+      0.3650542
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ny",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        210398.0,
+        500000.0
+      ],
+      [
+        1060.0,
+        1767.0
+      ]
+    ],
+    "sha256": {
+      "csv_hny.zip": "3b38d0b8d18287283f11de364356b34c76d6961ba0e50e6392382a390e0cf130",
+      "csv_pny.zip": "fc63037ca87828ccc499e877dbda5529ce834bfa2bffd1e8897585dcf9216104"
+    },
+    "released": 763,
+    "total": [
+      364611,
+      7530146,
+      2.4801526,
+      0.3850751,
+      0.310322
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ca",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        431585.0,
+        762631.0
+      ],
+      [
+        1367.0,
+        2060.0
+      ]
+    ],
+    "sha256": {
+      "csv_hca.zip": "7265d318ac1b54d50c2cdce733fb6f413eb8b733342d1da911283dee0d27a5f9",
+      "csv_pca.zip": "4a733837187ff93ab5e9d663bd2c8028969126db46d4d660a2df801627d1b524"
+    },
+    "released": 805,
+    "total": [
+      644675,
+      13217580,
+      2.7647177,
+      0.4764627,
+      0.4088102
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "tx",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        151055.0,
+        276316.0
+      ],
+      [
+        964.0,
+        1358.0
+      ]
+    ],
+    "sha256": {
+      "csv_htx.zip": "f85ea78cc1e5cae7ed1bb8d4287058a438eed8417c389307c4a2fed2dc76356f",
+      "csv_ptx.zip": "e77a29a61e7e500691069332464a6b4a747d82a53a62bd69b40d30a4c793d898"
+    },
+    "released": 787,
+    "total": [
+      465772,
+      10239349,
+      2.654827,
+      0.5192684,
+      0.4483046
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "fl",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        190757.0,
+        323689.0
+      ],
+      [
+        1098.0,
+        1547.0
+      ]
+    ],
+    "sha256": {
+      "csv_hfl.zip": "8bc62b8302b21313019c60252251287831c9e07642e702958c510c5cffde5139",
+      "csv_pfl.zip": "5c1da42105feb1a2681f180ac90cb54f80487e67ba29a15925382e8735b0fce3"
+    },
+    "released": 801,
+    "total": [
+      391318,
+      8157421,
+      2.3829346,
+      0.3567262,
+      0.2879577
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "dc",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        490000.0,
+        850000.0
+      ],
+      [
+        1300.0,
+        2088.0
+      ]
+    ],
+    "sha256": {
+      "csv_hdc.zip": "adcb2b74e8f9a887d5f2d47682e425a9538f1e8bccb5cecabfb18207ec8923be",
+      "csv_pdc.zip": "1f31331f2bf82780de05f89ea9a0056b4ed5cd9191e7c03a59956341153ffa57"
+    },
+    "released": 439,
+    "total": [
+      14396,
+      310104,
+      1.9781073,
+      0.2293134,
+      0.1812489
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "pr",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        90000.0,
+        140265.0
+      ],
+      [
+        402.0,
+        626.0
+      ]
+    ],
+    "sha256": {
+      "csv_hpr.zip": "d6e485fe5e24e936778cbe97d80bc741ded2df8dfbe39e2cf65cabfd2c0ccdb4",
+      "csv_ppr.zip": "f80c257a2f436fcfee7cb9003f0a83919a1de240e360521e3acd86b774b14bc1"
+    },
+    "released": 547,
+    "total": [
+      53161,
+      1196791,
+      2.323963,
+      0.3275267,
+      0.2345079
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "al",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        107896.0,
+        211952.0
+      ],
+      [
+        707.0,
+        1004.0
+      ]
+    ],
+    "sha256": {
+      "csv_hal.zip": "79332ad326f656923f05146c670556b650e138d0ec4902a0efdefec6f222b3fa",
+      "csv_pal.zip": "7856858d2ee5a7cb5348aa66a554caa53ce9b8bcc65359bb6c52b3962d59c120"
+    },
+    "released": 622,
+    "total": [
+      96163,
+      1902977,
+      2.3520247,
+      0.4003643,
+      0.3266781
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ak",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        233147.0,
+        353684.0
+      ],
+      [
+        1047.0,
+        1592.0
+      ]
+    ],
+    "sha256": {
+      "csv_hak.zip": "130644a9d3795504be6074e9e4b8c9532a76c47c08d3e8bcabec51a1b3f35f7d",
+      "csv_pak.zip": "aa67812772d11d615199d33f425095c5402e9b9d789d8c2d99a12a813e038b34"
+    },
+    "released": 413,
+    "total": [
+      11235,
+      260556,
+      2.6125094,
+      0.510919,
+      0.413934
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "az",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        209339.0,
+        350000.0
+      ],
+      [
+        977.0,
+        1399.0
+      ]
+    ],
+    "sha256": {
+      "csv_haz.zip": "5946c6e4767ab091d3fc4b0e370da40e4503e6acb75913614fdd359fbc2fac8e",
+      "csv_paz.zip": "c288085a3d05897264872cf23c472589397e84e2fd15d086b0cc8e2f5bb71a7b"
+    },
+    "released": 696,
+    "total": [
+      130284,
+      2683560,
+      2.5373008,
+      0.4520674,
+      0.383766
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ar",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        100000.0,
+        190757.0
+      ],
+      [
+        682.0,
+        930.0
+      ]
+    ],
+    "sha256": {
+      "csv_har.zip": "c9ed4e92bfb92729fe10cc7ddd554150f610974386d2b405045f63593d9bebf0",
+      "csv_par.zip": "9b1481c52d09af17dc4c04c378320999b37ad200dec26a947f399bdb0e1dea54"
+    },
+    "released": 571,
+    "total": [
+      58473,
+      1158464,
+      2.4185663,
+      0.4424479,
+      0.3742542
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "co",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        327466.0,
+        500000.0
+      ],
+      [
+        1180.0,
+        1691.0
+      ]
+    ],
+    "sha256": {
+      "csv_hco.zip": "4d53dfd8cc6732ed3709d829261cfcf74701dd15c3d842f38c47d6f9fbf60a8d",
+      "csv_pco.zip": "7ad5fc20a527ab46a3ba697cd2a2a128764d5b92805d25081c15cae1bacc60f7"
+    },
+    "released": 688,
+    "total": [
+      109887,
+      2227932,
+      2.4477228,
+      0.4203266,
+      0.3596093
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ct",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        230273.0,
+        370916.0
+      ],
+      [
+        1050.0,
+        1507.0
+      ]
+    ],
+    "sha256": {
+      "csv_hct.zip": "7ef752593ef3d6537f3bd7bc115e78baa1d94e706b8cdff5c09dded713b4f495",
+      "csv_pct.zip": "6cebe0ebe20345c0d38fd8abc5bb7658110878b9bb94814c4f1a601629fedfdc"
+    },
+    "released": 573,
+    "total": [
+      68496,
+      1397324,
+      2.4220124,
+      0.3901257,
+      0.3386781
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "de",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        215792.0,
+        339124.0
+      ],
+      [
+        1039.0,
+        1371.0
+      ]
+    ],
+    "sha256": {
+      "csv_hde.zip": "23eccd2966bcc0b0f6482a5c76df8357d8e444b83e9dd851eefb2f9dc1233b6a",
+      "csv_pde.zip": "780e91780b8586b8fd87b84563c8abf6782ca10f229cfb6a2423ce36dce5af09"
+    },
+    "released": 457,
+    "total": [
+      18641,
+      381097,
+      2.3765209,
+      0.3755264,
+      0.3018077
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ga",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        158964.0,
+        287841.0
+      ],
+      [
+        914.0,
+        1325.0
+      ]
+    ],
+    "sha256": {
+      "csv_hga.zip": "fe2bc970c4c0801d1e85a3288449ffdfd5d38ce293b0acd6e0c7ec43118e6feb",
+      "csv_pga.zip": "22dd188a3406168c01565d056e3849e3501e3c2dc952ceb04b434d1abf19c5db"
+    },
+    "released": 731,
+    "total": [
+      179642,
+      3885371,
+      2.5075374,
+      0.4546971,
+      0.3810061
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "hi",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        523348.0,
+        837356.0
+      ],
+      [
+        1403.0,
+        2198.0
+      ]
+    ],
+    "sha256": {
+      "csv_hhi.zip": "569d86806131210955f44a349f84ab3991d0a057a710134eeb11acd9a06bfdfe",
+      "csv_phi.zip": "3d67f903c5da0f435a1bfce668aaa5e05707fa1f0ca3abe73fec23929075177b"
+    },
+    "released": 516,
+    "total": [
+      24306,
+      478409,
+      2.777383,
+      0.436618,
+      0.329118
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "id",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        209339.0,
+        350000.0
+      ],
+      [
+        788.0,
+        1133.0
+      ]
+    ],
+    "sha256": {
+      "csv_hid.zip": "09dbb69a02b2da69c8c1ac4d81fda8962439c62b97c211834089abb035dc55dc",
+      "csv_pid.zip": "24366a24e3e9bc94b0be21d06555dbc86c6adc7d01495e78aba432b413608d39"
+    },
+    "released": 531,
+    "total": [
+      32249,
+      657098,
+      2.5858913,
+      0.5133222,
+      0.4277901
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "il",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        158964.0,
+        293075.0
+      ],
+      [
+        896.0,
+        1338.0
+      ]
+    ],
+    "sha256": {
+      "csv_hil.zip": "1485d92bf11060dd1808d08b5bb22d222383cdca20834cdf1191096fa5fa1420",
+      "csv_pil.zip": "fbf85381d593b9da46f32f878f85e42951ca28e82aca33db1f705f9640577f97"
+    },
+    "released": 737,
+    "total": [
+      247201,
+      4930251,
+      2.449768,
+      0.4145241,
+      0.3442604
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "in",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        123002.0,
+        210000.0
+      ],
+      [
+        768.0,
+        1028.0
+      ]
+    ],
+    "sha256": {
+      "csv_hin.zip": "730dcff0342ed9c48f9c60a2f8635fb9bd4c3516319a0b1a88a93279e5cead0e",
+      "csv_pin.zip": "4ec6c8dc54a1ac8110b181e680e6c19c19a609876a46adf317c2e3fe682040a0"
+    },
+    "released": 640,
+    "total": [
+      130903,
+      2622605,
+      2.4283009,
+      0.4389418,
+      0.3522257
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ia",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        121579.0,
+        214572.0
+      ],
+      [
+        718.0,
+        989.0
+      ]
+    ],
+    "sha256": {
+      "csv_hia.zip": "652efcba0c4580843b9784bc160d3dbdfd02b0b8e24cb65892bdd0492820c771",
+      "csv_pia.zip": "a42b81b96edd05b189bac72de8d2244a3acc0cb21f2a6b17e986a777463567c7"
+    },
+    "released": 566,
+    "total": [
+      66540,
+      1275892,
+      2.3663994,
+      0.4272532,
+      0.3599678
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ks",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        116574.0,
+        229895.0
+      ],
+      [
+        760.0,
+        1070.0
+      ]
+    ],
+    "sha256": {
+      "csv_hks.zip": "39e759e81c9f9548d57faa1e2acfb20dcb36ddc1c812252715bff38b5e36a0c1",
+      "csv_pks.zip": "e42cc3783698daecb9560130461559dc2286899717acfa03995cb9834601e82d"
+    },
+    "released": 544,
+    "total": [
+      58965,
+      1139750,
+      2.4373477,
+      0.4560483,
+      0.3754823
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ky",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        111133.0,
+        210000.0
+      ],
+      [
+        696.0,
+        973.0
+      ]
+    ],
+    "sha256": {
+      "csv_hky.zip": "9d876fe3eeb46cb8c0216c770c2b7238e881f985f21b83b6b52607524d69e939",
+      "csv_pky.zip": "eb723f769ad9df41b3ee69c45b9adff34ea80f7238bd22ba4c995f992bfe0588"
+    },
+    "released": 622,
+    "total": [
+      88660,
+      1748469,
+      2.4090676,
+      0.4221379,
+      0.338125
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "la",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        132000.0,
+        233147.0
+      ],
+      [
+        784.0,
+        1072.0
+      ]
+    ],
+    "sha256": {
+      "csv_hla.zip": "194cffcf549be611f1685699ef612dbb80fdd4cac9c9c05e8527a2a3f4c163af",
+      "csv_pla.zip": "7ae54a48644be81999077b7af4ee953a7f96a5cc6dec86635a587ec91eebf483"
+    },
+    "released": 643,
+    "total": [
+      85088,
+      1748695,
+      2.3787922,
+      0.4234729,
+      0.3248542
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "me",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        158964.0,
+        276316.0
+      ],
+      [
+        734.0,
+        1099.0
+      ]
+    ],
+    "sha256": {
+      "csv_hme.zip": "3b8d34a0f99e9d184645db3fa2d342205e6d698ef2a84bb4bbdcc98f6597b969",
+      "csv_pme.zip": "30eadd46229d22288a3eae28ca2d94cd40baee2c53f02956a7ad054a6f0aede1"
+    },
+    "released": 483,
+    "total": [
+      27996,
+      571065,
+      2.2417115,
+      0.3262711,
+      0.271934
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "md",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        270789.0,
+        431585.0
+      ],
+      [
+        1229.0,
+        1735.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmd.zip": "e63493c787632a849d1f1087b396ca93ba25b9e470ddcd231eba89d4000f17a0",
+      "csv_pmd.zip": "d76d9d93130afc53c500047968a2eaa3d9bb749faf845384251d9b1a474e7b8b"
+    },
+    "released": 621,
+    "total": [
+      111612,
+      2294271,
+      2.5302355,
+      0.4308196,
+      0.3433622
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ma",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        344422.0,
+        549515.0
+      ],
+      [
+        1087.0,
+        1800.0
+      ]
+    ],
+    "sha256": {
+      "csv_hma.zip": "95e5cd89dd8cefd58f5fc593430d3562964e0b942b1cdc5f8107bd8b845746b4",
+      "csv_pma.zip": "e5c2bb1276cf989f4037b3fc2beafefbb73bc2d41833aebe0f032f0b67adb915"
+    },
+    "released": 658,
+    "total": [
+      131029,
+      2714444,
+      2.4434916,
+      0.3743013,
+      0.3162821
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "mi",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        130837.0,
+        240000.0
+      ],
+      [
+        798.0,
+        1105.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmi.zip": "ff4024ac44e2ca7065bc143b7ccbe5dc64bf37e972f216e42a72c2bee2598af6",
+      "csv_pmi.zip": "6c941db1e99dbe587552a247364401320a4feee01863d648060194d655e879f6"
+    },
+    "released": 688,
+    "total": [
+      203062,
+      3976728,
+      2.3920022,
+      0.3951477,
+      0.3287914
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "mn",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        200000.0,
+        317928.0
+      ],
+      [
+        884.0,
+        1308.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmn.zip": "58f8ac67a60c4ba5207293ebcf8b0006059192747348789d7789418bdcc57bb7",
+      "csv_pmn.zip": "e80ca0468eaa352bdfba72b18511a637409e4f5188b954a1e9d94c8951eb0fd6"
+    },
+    "released": 636,
+    "total": [
+      111342,
+      2229095,
+      2.4351053,
+      0.4377821,
+      0.3665541
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ms",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        88969.0,
+        185458.0
+      ],
+      [
+        688.0,
+        970.0
+      ]
+    ],
+    "sha256": {
+      "csv_hms.zip": "cbaa443ebe797370c170e28f01b795eb5b28e38860afc38eb2cbf7eb7b858659",
+      "csv_pms.zip": "91e6779fdbb88b1afd93bafa2a9a377556378b01c40f02a937bf3f47f0f76d1e"
+    },
+    "released": 570,
+    "total": [
+      54591,
+      1108673,
+      2.4102039,
+      0.4345177,
+      0.3547394
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "mo",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        132470.0,
+        235506.0
+      ],
+      [
+        755.0,
+        1042.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmo.zip": "1c3ddca6cc93961f48c15755134445b6251f43ae80da055e3acd6bd23d8eb54a",
+      "csv_pmo.zip": "edccdcae82e4d803d85f97c9dbafb6acb76552b0f7cd5277c736fae225dc03a0"
+    },
+    "released": 669,
+    "total": [
+      124295,
+      2433818,
+      2.3797067,
+      0.4152615,
+      0.3297995
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "mt",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        200000.0,
+        349721.0
+      ],
+      [
+        733.0,
+        1050.0
+      ]
+    ],
+    "sha256": {
+      "csv_hmt.zip": "16643c235380bd8e8a9da4a3a1c755ef7c888e743a9aaf0e633b6a55b3df5431",
+      "csv_pmt.zip": "734adf87f1891325a4003e85e96c2379139a11868a97f29c594c75c960332087"
+    },
+    "released": 478,
+    "total": [
+      21727,
+      436476,
+      2.2855094,
+      0.369333,
+      0.3026856
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ne",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        139263.0,
+        233147.0
+      ],
+      [
+        770.0,
+        1060.0
+      ]
+    ],
+    "sha256": {
+      "csv_hne.zip": "059db8e05752237004bba4d44030ae2439033ab740a66b88715229017e89c731",
+      "csv_pne.zip": "275571e79321e157c1d50d8670c1afe4fcd73bd59ede8acaf2b21cbadc7b1c56"
+    },
+    "released": 489,
+    "total": [
+      39388,
+      766897,
+      2.4480654,
+      0.4716566,
+      0.3774118
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "nv",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        264940.0,
+        390000.0
+      ],
+      [
+        1050.0,
+        1465.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnv.zip": "43b393dba47ceb0f197be7c81cbd770a5c9ae20e4af827e367170a74b5dee41d",
+      "csv_pnv.zip": "3f977445ae98053af66eb1c5c8846529eca731a82c82557af37ab5f0c7ac6126"
+    },
+    "released": 634,
+    "total": [
+      55927,
+      1141955,
+      2.5232929,
+      0.4357413,
+      0.3742083
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "nh",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        237632.0,
+        366343.0
+      ],
+      [
+        1028.0,
+        1470.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnh.zip": "5b623debb865c6d76e75b23a180441b9f3704027dcbed394d2af179ba5ed2543",
+      "csv_pnh.zip": "6ea543faed402ec0feb5a92066a0f87f634191238307b2a75c729c65c01b9c0f"
+    },
+    "released": 491,
+    "total": [
+      27188,
+      540509,
+      2.3769114,
+      0.3602623,
+      0.3022336
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "nm",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        143684.0,
+        251207.0
+      ],
+      [
+        747.0,
+        1083.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnm.zip": "3bcf3a258e3e743d76dc5789005dee21a36245e8163e6b254b5d1897c40d7b92",
+      "csv_pnm.zip": "3f8cb9b1f4877856186189ab6f3a39bb5b6aedcbd4d512c79d2b8b56eac1a44a"
+    },
+    "released": 555,
+    "total": [
+      37952,
+      797596,
+      2.3617709,
+      0.4038548,
+      0.3429393
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "nc",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        150000.0,
+        276316.0
+      ],
+      [
+        816.0,
+        1179.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnc.zip": "bbd913ede906f854bbf59debcc17bf2e621874f3e31dfdce7add241050c84450",
+      "csv_pnc.zip": "0cbaad965aa7a94382a10e9db241f422daba5949f14168c77ed020e24740c413"
+    },
+    "released": 724,
+    "total": [
+      198037,
+      4034673,
+      2.3773763,
+      0.4012278,
+      0.3323521
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "nd",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        154737.0,
+        269740.0
+      ],
+      [
+        722.0,
+        1003.0
+      ]
+    ],
+    "sha256": {
+      "csv_hnd.zip": "5ec1759de42a64249f1fb2df53bd80b5faa0e7ed2d42deed3397db46dc085511",
+      "csv_pnd.zip": "cbcf394a65333170e41ae5f7202566828df28b6643745c90a0269650b63fa424"
+    },
+    "released": 456,
+    "total": [
+      16330,
+      316544,
+      2.3168691,
+      0.3938631,
+      0.3244067
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "oh",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        125000.0,
+        215526.0
+      ],
+      [
+        734.0,
+        1017.0
+      ]
+    ],
+    "sha256": {
+      "csv_hoh.zip": "ba14b712ff812ebcccc940255e9d5a014a7b4afa055c31e699e8f561e740c2f7",
+      "csv_poh.zip": "0a6d30e9a9b788ff3b28afdab554c47dc1578df9016487353d3f186ce3f2d468"
+    },
+    "released": 702,
+    "total": [
+      237229,
+      4754159,
+      2.357801,
+      0.4070213,
+      0.3258337
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ok",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        107896.0,
+        200000.0
+      ],
+      [
+        734.0,
+        1010.0
+      ]
+    ],
+    "sha256": {
+      "csv_hok.zip": "16932b5b9a1b6824b9320ea57cd72944152ff6a6852ba5976b511686070d00c8",
+      "csv_pok.zip": "439ce6fb069d3486cbacde9085958ff5e67317f6c9f7e9fbc4f5b5e17d1e7461"
+    },
+    "released": 572,
+    "total": [
+      73025,
+      1503879,
+      2.4511719,
+      0.4609779,
+      0.3848222
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "or",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        296733.0,
+        450398.0
+      ],
+      [
+        1043.0,
+        1494.0
+      ]
+    ],
+    "sha256": {
+      "csv_hor.zip": "e37d3f964d8ae67f69e2045cfdbccfa1a0a07991dc59183c82c1a1e0a2d0a57a",
+      "csv_por.zip": "c67f6f82e3ab130e9249a2d8413be9ac13509013646e9ce8c04cfab20d3796c2"
+    },
+    "released": 654,
+    "total": [
+      81227,
+      1658092,
+      2.431467,
+      0.3943533,
+      0.3243306
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "pa",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        150000.0,
+        269740.0
+      ],
+      [
+        837.0,
+        1227.0
+      ]
+    ],
+    "sha256": {
+      "csv_hpa.zip": "d83592162f69ec0d27155c2117798c9ba6599f15fc0e6c2fe9643634d8f4b61c",
+      "csv_ppa.zip": "808ad8a6f32d548df0c487474508d68b2e6a465aa76fcace7c05c418bdecf997"
+    },
+    "released": 719,
+    "total": [
+      260243,
+      5147784,
+      2.3748928,
+      0.3821829,
+      0.3046938
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "sc",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        135000.0,
+        260000.0
+      ],
+      [
+        816.0,
+        1149.0
+      ]
+    ],
+    "sha256": {
+      "csv_hsc.zip": "594418a541478af3943d4686349ea5ea5596cc0257712e500790a3dbf5af811b",
+      "csv_psc.zip": "67260b9e92dac9091b2cc838589e2f68dc65336487f6d7e057431e921a618016"
+    },
+    "released": 683,
+    "total": [
+      97473,
+      1976452,
+      2.3637938,
+      0.387083,
+      0.3236901
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "sd",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        143684.0,
+        250000.0
+      ],
+      [
+        674.0,
+        951.0
+      ]
+    ],
+    "sha256": {
+      "csv_hsd.zip": "58dbae03a974e7872b64782ddedc8f992bfcb2ae2ec0d9b3703269bea9a76659",
+      "csv_psd.zip": "03462ef7b79ea2a150f03a1cf650e03c727bdf7cfb0d1b9c4f174e30970d74bf"
+    },
+    "released": 440,
+    "total": [
+      17735,
+      345782,
+      2.3889011,
+      0.4438201,
+      0.3694756
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "tn",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        147000.0,
+        269740.0
+      ],
+      [
+        788.0,
+        1144.0
+      ]
+    ],
+    "sha256": {
+      "csv_htn.zip": "95e0e526674b8ff5d7f84b098edb4d38ed65fcd9801e9f1a2c603b2290c8c0b0",
+      "csv_ptn.zip": "8de112d01a2c9a9c552ebf42862e8abe6b722e56f237662a269f5f18aed3b4bc"
+    },
+    "released": 686,
+    "total": [
+      131354,
+      2664786,
+      2.4009928,
+      0.4103346,
+      0.3280864
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "ut",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        276316.0,
+        420000.0
+      ],
+      [
+        964.0,
+        1381.0
+      ]
+    ],
+    "sha256": {
+      "csv_hut.zip": "eebada91ac2ea4322c7179d7d66b9184979bd187339b665d1c5bbbe61975216c",
+      "csv_put.zip": "0149fbedc1c195b66c25ebe62c0f0562e748184572d0cb9f748ec74eb1385c93"
+    },
+    "released": 587,
+    "total": [
+      51282,
+      1033650,
+      2.9807275,
+      0.6664161,
+      0.5822928
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "vt",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        188405.0,
+        312629.0
+      ],
+      [
+        863.0,
+        1284.0
+      ]
+    ],
+    "sha256": {
+      "csv_hvt.zip": "da4657b98aff6d9d7463e26e372a13b5aa708b8fb0b6f25a0383eefc3a31e395",
+      "csv_pvt.zip": "2b1e96a4dcbc4e921dcf2057883df5185deeac3f49fe2420bb64977d6ecf993b"
+    },
+    "released": 399,
+    "total": [
+      13560,
+      262516,
+      2.2344809,
+      0.3209747,
+      0.2622697
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "va",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        222550.0,
+        418678.0
+      ],
+      [
+        1049.0,
+        1647.0
+      ]
+    ],
+    "sha256": {
+      "csv_hva.zip": "f5470dfba6381eef5228a89d413ac82863bda161612829f64dfe07fb13410bfd",
+      "csv_pva.zip": "6d93eab042fc0f2dbb6b48e41bed746a1469b706423230290aad2dc51d744e27"
+    },
+    "released": 704,
+    "total": [
+      159839,
+      3248529,
+      2.4676258,
+      0.4189779,
+      0.34796
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "wa",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        317928.0,
+        529880.0
+      ],
+      [
+        1151.0,
+        1748.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwa.zip": "daed2c0504a0a2bc3a11fcc97ef838ef3b0eb19cef70b307ce638ef419b4aa55",
+      "csv_pwa.zip": "846fcd008a7d7f4ecc205af3f616e1b75c7bba8c609916ae96b9c358cff681aa"
+    },
+    "released": 722,
+    "total": [
+      144930,
+      2931842,
+      2.5038549,
+      0.4212713,
+      0.3486545
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "wv",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        90000.0,
+        180000.0
+      ],
+      [
+        647.0,
+        903.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwv.zip": "e00170769c6eecaf61a3018c72eecad9248ba1c2c1d2cf4502007edc33aa0282",
+      "csv_pwv.zip": "93fc4b6594c8916e66a3c42c0f47006311b654447c75d90f45af40c3738d5159"
+    },
+    "released": 495,
+    "total": [
+      36056,
+      711353,
+      2.2894484,
+      0.3549489,
+      0.2970199
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "wi",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        159686.0,
+        267000.0
+      ],
+      [
+        788.0,
+        1065.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwi.zip": "cfd67cb6be0341120403c122044f4b92e83006cc83418a012286df0576f0cba4",
+      "csv_pwi.zip": "5e34f077fa6b27d50a3763e8c16886cae8876e54d0686a1cd631bca861cc0267"
+    },
+    "released": 643,
+    "total": [
+      121576,
+      2401827,
+      2.3368777,
+      0.4010843,
+      0.3228959
+    ]
+  },
+  {
+    "year": 2021,
+    "state": "wy",
+    "metrics": [
+      "residents",
+      "children_5_17",
+      "public_K12",
+      "age0_4",
+      "age5_17",
+      "age18_34",
+      "age35_44",
+      "age45_54",
+      "age55_64",
+      "age65_74",
+      "age75plus",
+      "enrolled_K5",
+      "enrolled_6_8",
+      "enrolled_9_12",
+      "public_K5",
+      "public_6_8",
+      "public_9_12"
+    ],
+    "cuts": [
+      [
+        191210.0,
+        302109.0
+      ],
+      [
+        723.0,
+        1028.0
+      ]
+    ],
+    "sha256": {
+      "csv_hwy.zip": "e55a976bb4ba0d1177d7daf34dda51b08e41e751f7a1159da29715976ca4bda1",
+      "csv_pwy.zip": "1c71dbbcf1159418126f96b4d11d74091cd399935603e4775ee1ae2bc09c780b"
+    },
+    "released": 392,
+    "total": [
+      11768,
+      230654,
+      2.3569979,
+      0.4211633,
+      0.3634361
+    ]
+  }
+]
